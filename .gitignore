@@ -1,0 +1,8 @@
+# Minecraft 的語言檔是 Mojang 的遊戲資產，本專案不包含也不散布。
+# 使用者請從自己合法取得的遊戲安裝就地產生：
+#     python3 tools/build-corpus.py ~/.minecraft
+references/corpus/
+
+.DS_Store
+__pycache__/
+*.pyc
